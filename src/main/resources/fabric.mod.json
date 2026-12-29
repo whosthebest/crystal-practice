@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "crystalpractice",
+  "version": "1.0.0",
+  "name": "Crystal Practice",
+  "description": "Singleplayer crystal and anchor PvP practice.",
+  "environment": "client",
+  "entrypoints": { "client": ["dev.practice.crystal.CrystalPractice"] },
+  "depends": { "fabricloader": ">=0.18.1", "minecraft": "1.21.11", "java": ">=21", "fabric-api": "*" }
+}
